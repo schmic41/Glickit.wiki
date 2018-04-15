@@ -1,1 +1,1 @@
-The docs for this project can be found [here](https://github.com/schmic41/Glickit/blob/master/doc/index.html).
+[The docs for this project can be found here.](https://schmic41.github.io/Glickit/)
